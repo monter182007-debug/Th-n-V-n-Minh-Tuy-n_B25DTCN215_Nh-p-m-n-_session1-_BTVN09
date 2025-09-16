@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="mxMyDJI57ieSbc27GvgU">
+    <mxGraphModel dx="997" dy="543" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-1" value="&lt;h2&gt;Bắt đầu&lt;/h2&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="350" y="10" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.145;exitY=0.855;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="391.52" y="60" as="sourcePoint" />
+            <mxPoint x="392" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-11" value="&lt;h4&gt;Khách hàng nhập thông tin chuyến bay&lt;br&gt;(input)&lt;br&gt;Thiết bị :bàn phím,màn hình&lt;br&gt;Phần mềm:&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td data-col-size=&quot;md&quot; data-end=&quot;1644&quot; data-start=&quot;1596&quot;&gt;Giao diện tìm kiếm chuyến bay (Website/App&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td data-col-size=&quot;md&quot; data-end=&quot;1596&quot; data-start=&quot;1567&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/h4&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="245" y="120" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.105;exitY=1.018;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="260" as="sourcePoint" />
+            <mxPoint x="240" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-13" value="&lt;h4&gt;Hệ thống tìm kiếm và hiển thị danh sách chuyến bay phù hợp&lt;br&gt;Thiết bị:Máy chủ, cơ sở dữ liệu hàng không&lt;br&gt;Phần mềm:Hệ thống quản lý đặt vé&lt;/h4&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="70" y="300" width="270" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-16" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="CLQewRMQOPUuRj6SoaSU-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="360" as="sourcePoint" />
+            <mxPoint x="430" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-17" value="&lt;br&gt;&lt;h4&gt;Danh sách chuyến bay hiển thị cho khách hàng.&lt;br&gt;Phần mềm:Hệ thống quản lý đặt vé&lt;/h4&gt;&lt;div&gt;&lt;h4&gt;Thiết bị:Máy chủ, cơ sở dữ liệu hàng không&lt;br&gt;&lt;/h4&gt;&lt;br&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="470" y="290" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-21" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.278;exitY=1.013;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-17" target="CLQewRMQOPUuRj6SoaSU-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="470" as="sourcePoint" />
+            <mxPoint x="553" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-22" value="&lt;h3&gt;&amp;nbsp;Khách hàng chọn chuyến bay mong muốn.&lt;br&gt;Thiết bị:Bàn phím, màn hình cảm ứng&lt;br&gt;Phầm mềm:Website/App hiển thị danh sách chuyến bay.&lt;/h3&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="493" y="480" width="287" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-23" value="" style="endArrow=classic;html=1;rounded=0;exitX=-0.01;exitY=0.417;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-22" target="CLQewRMQOPUuRj6SoaSU-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="560" as="sourcePoint" />
+            <mxPoint x="360" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-24" value="&lt;h3&gt;Khách hàng nhập thông tin cá nhân (họ tên, số CMND/Hộ chiếu, số điện thoại, email).&lt;br&gt;Thiết bị:bàn phím,màn hình&lt;br&gt;Phần mềm:Form nhập dữ liệu khách hàng &lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td data-col-size=&quot;sm&quot; data-end=&quot;1924&quot; data-start=&quot;1896&quot;&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/h3&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td data-col-size=&quot;md&quot; data-end=&quot;1953&quot; data-start=&quot;1924&quot;&gt;&lt;br&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="470" width="340" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-25" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.415;exitY=0.971;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" target="CLQewRMQOPUuRj6SoaSU-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160.5499999999999" y="610" as="sourcePoint" />
+            <mxPoint x="260" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-26" value="&lt;h3&gt;Hệ thống ghi nhận thông tin và yêu cầu thanh toán.&lt;/h3&gt;&lt;h3&gt;&lt;br&gt;&lt;/h3&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="130" y="690" width="270" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-28" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.469;exitY=0.991;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-26" target="CLQewRMQOPUuRj6SoaSU-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="245" y="880" as="sourcePoint" />
+            <mxPoint x="300" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-29" value="&lt;h3&gt;Thanh toán có thành công không?&lt;/h3&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="280" y="860" width="240" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-35" value="" style="curved=1;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="910" as="sourcePoint" />
+            <mxPoint x="410" y="760" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="530" y="910" />
+              <mxPoint x="540" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-38" value="&lt;h2&gt;Không&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="490" y="793" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-39" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="1060" as="sourcePoint" />
+            <mxPoint x="400" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-40" value="&lt;h2&gt;Có&lt;/h2&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1013" width="50" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-41" value="&lt;h3&gt;Hệ thống xác nhận vé và ghi vào cơ sở dữ liệu.&lt;/h3&gt;&lt;h3&gt;Thiết bị:Máy chủ, cơ sở dữ liệu&lt;br&gt;Phần mềm:Hệ thống quản lý vé máy bay &lt;/h3&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1090" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-42" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.532;exitY=1.022;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-41" target="CLQewRMQOPUuRj6SoaSU-43">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="1290" as="sourcePoint" />
+            <mxPoint x="420" y="1300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-43" value="&lt;h3&gt;&amp;nbsp;Xuất vé điện tử cho khách hàng&lt;br&gt;Thiết bị Xuất vé điện tử cho khách hàng&lt;br&gt;Phằn mềm:Hệ thống gửi mail tự động, file&amp;nbsp;&lt;/h3&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1280" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-44" value="&lt;h3&gt;Kết thúc&lt;/h3&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="373" y="1430" width="127" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CLQewRMQOPUuRj6SoaSU-46" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.437;exitY=1.018;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CLQewRMQOPUuRj6SoaSU-43" target="CLQewRMQOPUuRj6SoaSU-44">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="421.5" y="1430" as="sourcePoint" />
+            <mxPoint x="471.5" y="1380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
